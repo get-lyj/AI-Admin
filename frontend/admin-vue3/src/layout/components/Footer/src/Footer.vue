@@ -18,6 +18,6 @@ const title = computed(() => appStore.getTitle)
     :class="prefixCls"
     class="h-[var(--app-footer-height)] bg-[var(--app-content-bg-color)] text-center leading-[var(--app-footer-height)] text-[var(--el-text-color-placeholder)] overflow-hidden"
   >
-    Copyright ©2021-present {{ title }}
+    Copyright ©2026-present {{ title }}
   </div>
 </template>

@@ -8,36 +8,36 @@
     <version>${revision}</version>
     <packaging>pom</packaging>
     <modules>
-        <module>yudao-dependencies</module>
-        <module>yudao-framework</module>
+        <module>ai-admin-dependencies</module>
+        <module>ai-admin-framework</module>
         <!-- Server 主项目 -->
-        <module>yudao-server</module>
+        <module>ai-admin-server</module>
         <!-- 各种 module 拓展 -->
-        <module>yudao-module-system</module>
-        <module>yudao-module-member</module>
-        <module>yudao-module-infra</module>
+        <module>ai-admin-module-system</module>
+        <module>ai-admin-module-member</module>
+        <module>ai-admin-module-infra</module>
 
-<!--        <module>yudao-module-bpm</module>-->
-<!--        <module>yudao-module-report</module>-->
-<!--        <module>yudao-module-mp</module>-->
-        <module>yudao-module-pay</module>
-        <module>yudao-module-mall</module>
-<!--        <module>yudao-module-crm</module>-->
-<!--        <module>yudao-module-erp</module>-->
-<!--        <module>yudao-module-iot</module>-->
-<!--        <module>yudao-module-mes</module>-->
-<!--        <module>yudao-module-wms</module>-->
-<!--        <module>yudao-module-hrm</module>-->
-<!--        <module>yudao-module-fms</module>-->
-<!--        <module>yudao-module-pms</module>-->
-<!--        <module>yudao-module-oa</module>-->
-<!--        <module>yudao-module-im</module>-->
+<!--        <module>ai-admin-module-bpm</module>-->
+<!--        <module>ai-admin-module-report</module>-->
+<!--        <module>ai-admin-module-mp</module>-->
+        <module>ai-admin-module-pay</module>
+        <module>ai-admin-module-mall</module>
+<!--        <module>ai-admin-module-crm</module>-->
+<!--        <module>ai-admin-module-erp</module>-->
+<!--        <module>ai-admin-module-iot</module>-->
+<!--        <module>ai-admin-module-mes</module>-->
+<!--        <module>ai-admin-module-wms</module>-->
+<!--        <module>ai-admin-module-hrm</module>-->
+<!--        <module>ai-admin-module-fms</module>-->
+<!--        <module>ai-admin-module-pms</module>-->
+<!--        <module>ai-admin-module-oa</module>-->
+<!--        <module>ai-admin-module-im</module>-->
 <!-- 请参考 https://doc.iocoder.cn/ai/build/ 文档，启动 AI Agent 平台（SpringAI）！！！ -->
-        <module>yudao-module-ai1-springai</module>
+        <module>ai-admin-module-ai1-springai</module>
     </modules>
 
     <name>${project.artifactId}</name>
-    <description>芋道项目基础脚手架</description>
+    <description>AI-Admin 后台管理平台</description>
     <url>https://github.com/YunaiV/ruoyi-vue-pro</url>
 
     <properties>

@@ -239,10 +239,10 @@ pipeline {
 
     environment {
         // 应用名称，同时是服务器上的目录名、Jar 包名
-        APP_NAME = 'yudao-server'
+        APP_NAME = 'ai-admin-server'
         // Maven 模块与 Jar 包路径
-        APP_MODULE = 'yudao-server'
-        APP_JAR = 'yudao-server/target/yudao-server.jar'
+        APP_MODULE = 'ai-admin-server'
+        APP_JAR = 'ai-admin-server/target/yudao-server.jar'
         // 服务端口，用于启动检查。app.env 中设置了 SERVER_PORT 时，以 SERVER_PORT 为准
         APP_PORT = '48080'
         // Jenkins 凭据 ID：SSH 私钥（SSH Username with private key）、known_hosts 文件（Secret file）

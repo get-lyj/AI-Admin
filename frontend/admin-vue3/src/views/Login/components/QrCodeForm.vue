@@ -25,7 +25,7 @@
   </el-row>
 </template>
 <script lang="ts" setup>
-import logoImg from '@/assets/imgs/logo.png'
+const logoImg = '/ai-admin.svg'
 import * as LoginApi from '@/api/login'
 import { AuthQrcodeStatusEnum } from '@/api/login'
 import type { AuthQrcodeCreateRespVO } from '@/api/login'

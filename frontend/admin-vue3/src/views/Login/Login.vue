@@ -7,7 +7,7 @@
     <header class="login-header">
       <div class="brand">
         <span class="brand-mark">
-          <img alt="" src="@/assets/imgs/logo.png" />
+          <img alt="" src="/ai-admin.svg" />
         </span>
         <span class="brand-name">{{ underlineToHump(appStore.getTitle) }}</span>
       </div>

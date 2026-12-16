@@ -147,8 +147,8 @@ export default {
     small: 'Small'
   },
   login: {
-    welcome: 'Welcome to the system',
-    message: 'Backstage management system',
+    welcome: 'Welcome to AI-Admin',
+    message: 'Manage people, products, orders and AI services',
     tenantname: 'TenantName',
     username: 'Username',
     password: 'Password',

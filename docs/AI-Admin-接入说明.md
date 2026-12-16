@@ -4,9 +4,9 @@
 
 本仓库基于芋道 `ruoyi-vue-pro`，复用原生 system 登录、RBAC、分页、字典、异常处理和 MyBatis-Plus。商品、订单、会员统计和 AI 能力直接启用上游模块，沿用上游 DO、Mapper、Service、Controller、权限码和 SQL，不另造重复表：
 
-- `yudao-module-member`：会员用户和统计
-- `yudao-module-mall`：商品、交易、营销和统计
-- `yudao-module-ai1-springai`：模型供应商、模型、Agent、会话及 AI 调用
+- `ai-admin-module-member`：会员用户和统计
+- `ai-admin-module-mall`：商品、交易、营销和统计
+- `ai-admin-module-ai1-springai`：模型供应商、模型、Agent、会话及 AI 调用
 - `frontend/admin-vue3`：Vue3 + Element Plus 芋道管理端，包含商城与 AI 页面
 
 商品 SPU/SKU、订单拆分、状态机及库存扣减复用商城模块的数据模型和事务服务。库存扣减依赖数据库条件更新/事务，避免在 Controller 层自行读改库存。
@@ -55,9 +55,9 @@ App 端采用芋道会员 token/鉴权和标准响应格式：
 
 ## 启动与构建
 
-1. 配置 `yudao-server/src/main/resources/application.yaml` 的数据库、Redis、租户和文件存储。
+1. 配置 `ai-admin-server/src/main/resources/application.yaml` 的数据库、Redis、租户和文件存储。
 2. 开发环境使用 JDK 17+ 和 Maven；当前运行环境的 Java 11 无法验证 Spring AI 依赖的完整启动。
 3. 在 `frontend/admin-vue3` 按其 README 安装 Node 依赖，将 `.env.example` 复制为 `.env` 并配置后端 API 地址后启动管理端。
-4. 启动 `yudao-server` 后登录系统，按需分配 `product:*`、`trade:*`、`member:*`、`ai1:*` 权限。
+4. 启动 `ai-admin-server` 后登录系统，按需分配 `product:*`、`trade:*`、`member:*`、`ai1:*` 权限。
 
 管理端源代码为独立嵌入副本；上游版本和许可证信息见 `frontend/admin-vue3` 内文件。
